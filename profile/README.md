@@ -2,7 +2,7 @@
 Some nerds.
 
 ## Members
-* @SuitablyMysterious - nerd who has too many unfinished projects
+* @SuitablyMysterious - nerd who does things in an overcomplicated way
 * @HippoProgrammer - nerd who has too many Raspberry Pis
 
 ## Projects
